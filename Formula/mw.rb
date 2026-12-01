@@ -5,13 +5,13 @@
 class Mw < Formula
   desc "Master da Web from the terminal — VPS instances, serverless apps, databases, storage and network"
   homepage "https://www.masterdaweb.com"
-  version "0.4.4"
+  version "0.5.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.4.4/mw_0.4.4_darwin_amd64.tar.gz"
-      sha256 "b4bf1975b05e2c111698ccace060cd8aca20f5599644f281a25d67ac632ab8da"
+      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.5.0/mw_0.5.0_darwin_amd64.tar.gz"
+      sha256 "72a9d3daadfc691b9be2c984a05fc63fd6ee43dbbd9a31899b4fb18ef52f33a0"
 
       define_method(:install) do
         bin.install "mw"
@@ -19,8 +19,8 @@ class Mw < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.4.4/mw_0.4.4_darwin_arm64.tar.gz"
-      sha256 "f3da9dcd1444f22653594da12d46d39a595ea1015347bd4b81a229c338910c48"
+      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.5.0/mw_0.5.0_darwin_arm64.tar.gz"
+      sha256 "47053296270a25e5bd42a1cfb357c300e663360fde7338db55d6cd6b71c9a632"
 
       define_method(:install) do
         bin.install "mw"
@@ -31,16 +31,16 @@ class Mw < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.4.4/mw_0.4.4_linux_amd64.tar.gz"
-      sha256 "d6340cac6fac1533a69bba71565b97617015bac3db3edf6ee2d15e10c35130d3"
+      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.5.0/mw_0.5.0_linux_amd64.tar.gz"
+      sha256 "5e0cb3e1211a86ef4fe05b399b30c084c44a50677e4b0c8bc820e1a9a0e55a03"
       define_method(:install) do
         bin.install "mw"
         generate_completions_from_executable(bin/"mw", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.4.4/mw_0.4.4_linux_arm64.tar.gz"
-      sha256 "164aadf5c876ccd7a937fd97967d4ea976a3698ad30d0525a6434c662c2af04c"
+      url "https://github.com/masterdaweb/mw-cli/releases/download/v0.5.0/mw_0.5.0_linux_arm64.tar.gz"
+      sha256 "d66c826497e382f18f44ac92406e36a3eca3a050fe30fd3d7e3874338be22dbf"
       define_method(:install) do
         bin.install "mw"
         generate_completions_from_executable(bin/"mw", "completion")
